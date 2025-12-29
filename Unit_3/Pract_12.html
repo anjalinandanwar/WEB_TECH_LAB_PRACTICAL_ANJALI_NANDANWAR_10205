@@ -1,0 +1,34 @@
+<!--JavaScript-enabled web page that performs basic arithmetic operations using input from users-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arithmetic operations in JavaScript</title>
+    </head>
+    <body>
+        <h2>Basic Arithmetic Operations</h2>
+        <h6>Arithmetic operators include addition, subtraction, multiplication, division, and modulus. </h6>
+    </body>
+    <script>
+        let num1=Number(prompt("Enter a number : "));
+        let opr=prompt("Enter the operator : ");
+        let num2=Number(prompt("Enter another number : "));
+        if(opr=="+"){
+            document.write("The addition is : "+(num1+num2));
+        }
+        else if(opr=="-"){
+            document.write("The subtraction is : "+(num1-num2));
+        }
+        else if(opr=="*"){
+            document.write("The multiplication is : "+(num1*num2));
+        }
+        else if(opr=="/"){
+            document.write("The division is : "+(num1/num2));
+        }
+        else if(opr=="%"){
+            document.write("The remainder is : "+(num1%num2));
+        }
+        else{
+            document.write("Invalid operation.")
+        }
+    </script>
+</html>

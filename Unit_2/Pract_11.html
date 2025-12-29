@@ -1,0 +1,96 @@
+<!--Use div and span elements for layout and apply styling with CSS-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Div and Span Layout Example</title>
+    <style>
+        /* General body styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8ff;
+            color: #333;
+        }
+        /* Header */
+        .header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        /* Navigation bar using span */
+        .nav span {
+            display: inline-block;
+            margin: 0 15px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .nav span:hover {
+            color: #ffeb3b;
+        }
+        /* Main content area */
+        .content {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+        /* Sidebar */
+        .sidebar {
+            flex: 1;
+            background-color: #e0f7fa;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        /* Main article */
+        .main {
+            flex: 2;
+            background-color: #fff9c4;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        /* Highlighted text using span */
+        .highlight {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+        /* Footer */
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Welcome to My Website</h1>
+        <div class="nav">
+            <span>Home</span>
+            <span>About</span>
+            <span>Services</span>
+            <span>Contact</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Some quick links or info here.</p>
+            <p><span class="highlight">Important!</span> Check this out.</p>
+        </div>
+        <div class="main">
+            <h2>Main Content</h2>
+            <p>This is the main section where the primary content will go.<br>
+                Divs are used for structural blocks: header, navigation, content, sidebar, main area, footer.<br>
+                Spans are used for inline items like navigation links or highlighted text.
+            </p>
+            <p>You can use <span class="highlight">spans</span> to highlight important words inline.</p>
+        </div>
+    </div>
+    <div class="footer">
+        &copy; 2025 My Website. All rights reserved.
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!--Add interactivity using event listeners (addEventListener, removeEventListener) for mouse/keyboard
+events-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener Demo</title>
+    <style>
+        #box {
+            width: 250px;
+            height: 120px;
+            background-color: lightcoral;
+            text-align: center;
+            line-height: 120px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+<h2>JavaScript Event Listeners</h2>
+<button id="add">Add Mouse Event</button>
+<button id="remove">Remove Mouse Event</button>
+<div id="box">Hover Over Me</div>
+<p>Press any key on the keyboard</p>
+<script>
+    let box = document.getElementById("box");
+    let addBtn = document.getElementById("add");
+    let removeBtn = document.getElementById("remove");
+
+    // Mouse event function
+    function changeColor() {
+        box.style.backgroundColor = "lightgreen";
+        box.innerHTML = "Mouse Over!";
+    }
+
+    function resetColor() {
+        box.style.backgroundColor = "lightcoral";
+        box.innerHTML = "Hover Over Me";
+    }
+
+    // Add mouse events
+    addBtn.addEventListener("click", function () {
+        box.addEventListener("mouseover", changeColor);
+        box.addEventListener("mouseout", resetColor);
+        alert("Mouse events added");
+    });
+
+    // Remove mouse events
+    removeBtn.addEventListener("click", function () {
+        box.removeEventListener("mouseover", changeColor);
+        box.removeEventListener("mouseout", resetColor);
+        alert("Mouse events removed");
+    });
+
+    // Keyboard event
+    document.addEventListener("keydown", function (event) {
+        alert("Key pressed: " + event.key);
+    });
+</script>
+</body>
+</html>

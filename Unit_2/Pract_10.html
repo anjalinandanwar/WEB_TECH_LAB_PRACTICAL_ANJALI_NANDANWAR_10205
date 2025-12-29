@@ -1,0 +1,84 @@
+<!--Responsive web page using media queries and mobile-first design with flexible units-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Web Page</title>
+<style>
+  /* ----- BASIC STYLE ----- */
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f9ff;
+    color: #333;
+    padding: 16px;
+  }
+  header {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #7c3aed, #06b6d4);
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+  /* ----- FLEXIBLE SECTION ----- */
+  .intro {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    margin-bottom: 24px;
+  }
+  /* ----- RESPONSIVE GRID ----- */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .box {
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+  }
+  /* ----- MEDIA QUERIES (TABLET) ----- */
+  @media (min-width: 600px) {
+    .grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  /* ----- MEDIA QUERIES (DESKTOP) ----- */
+  @media (min-width: 900px) {
+    .grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    h1 {
+      font-size: 32px;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Responsive Design Demo</h1>
+</header>
+<section class="intro">
+  <p>
+    This page adjusts its layout depending on the screen size.  
+    Resize the window or open it on a mobile device to see the changes.
+  </p>
+</section>
+<section class="grid">
+  <div class="box">Box 1</div>
+  <div class="box">Box 2</div>
+  <div class="box">Box 3</div>
+  <div class="box">Box 4</div>
+  <div class="box">Box 5</div>
+  <div class="box">Box 6</div>
+</section>
+</body>
+</html>

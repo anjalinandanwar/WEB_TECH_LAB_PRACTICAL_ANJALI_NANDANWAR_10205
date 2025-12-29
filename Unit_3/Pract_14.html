@@ -1,0 +1,42 @@
+<!--Create and invoke user-defined functions in JavaScript; use var, let, and const for scope demonstration-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions and Scope</title>
+</head>
+<body>
+<h2>JavaScript User-Defined Functions & Scope</h2>
+<script>
+    // --------- USER-DEFINED FUNCTION ---------
+    function calculateSquare(num) {
+        return num * num;
+    }
+    // Function invocation
+    let number = parseInt(prompt("Enter a number:"));
+    let result = calculateSquare(number);
+    document.write("Square of " + number + " is: " + result + "<br><br>");
+    // --------- VAR SCOPE DEMONSTRATION ---------
+    document.write("<h3>var Scope</h3>");
+    if (true) {
+        var x = 10; // function/global scope
+        document.write("Inside block, x = " + x + "<br>");
+    }
+    document.write("Outside block, x = " + x + "<br><br>");
+    // --------- LET SCOPE DEMONSTRATION ---------
+    document.write("<h3>let Scope</h3>");
+    if (true) {
+        let y = 20; // block scope
+        document.write("Inside block, y = " + y + "<br>");
+    }
+    document.write("Outside block, y is NOT accessible<br><br>");
+    // --------- CONST SCOPE DEMONSTRATION ---------
+    document.write("<h3>const Scope</h3>");
+    if (true) {
+        const z = 30; // block scope & constant
+        document.write("Inside block, z = " + z + "<br>");
+    }
+    document.write("Outside block, z is NOT accessible<br>");
+</script>
+
+</body>
+</html>
